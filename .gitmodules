@@ -1,0 +1,3 @@
+[submodule "services/ai-brain"]
+	path = services/ai-brain
+	url = https://github.com/kndKD/aegis-x-brain.git

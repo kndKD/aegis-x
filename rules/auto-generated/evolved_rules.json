@@ -1,0 +1,41 @@
+[
+  {
+    "rule_id": "AUTO-T1059-MACRO",
+    "keywords": [
+      "winword.exe",
+      "powershell.exe",
+      "encodedcommand"
+    ],
+    "severity": "CRITICAL",
+    "mitre_tactic": "TA0002 - Execution",
+    "action": "alert_and_dry_run_block",
+    "created_at": "2026-12-17T07:26:22.452459+00:00",
+    "source": "AEGIS_X_AI_EVOLVER"
+  },
+  {
+    "rule_id": "AUTO-T1071-C2-4444",
+    "keywords": [
+      "4444",
+      "c2",
+      "reverse_shell"
+    ],
+    "severity": "HIGH",
+    "mitre_tactic": "TA0011 - Command and Control",
+    "action": "alert_and_dry_run_block",
+    "created_at": "2026-12-17T07:26:22.488365+00:00",
+    "source": "AEGIS_X_AI_EVOLVER"
+  },
+  {
+    "rule_id": "AUTO-T1003-LSASS-NEW",
+    "keywords": [
+      "comsvcs.dll",
+      "minidump",
+      "lsass.exe"
+    ],
+    "severity": "CRITICAL",
+    "mitre_tactic": "TA0006 - Credential Access",
+    "action": "alert_and_dry_run_block",
+    "created_at": "2026-12-17T07:30:42.350357+00:00",
+    "source": "AEGIS_X_AI_EVOLVER"
+  }
+]
