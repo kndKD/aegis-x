@@ -10,14 +10,11 @@
     <img src="./assets/aegis-x-banner.jpg" alt="AEGIS-X Doomsday Shield" width="100%" style="border-radius: 12px; border: 1px solid rgba(0, 230, 91, 0.2);" />
 
 
-   <p align="center">
-     <img src="https://img.shields.io/badge/Architecture-Split--Repo%20%7C%20Zero--Trust-00e65b?style=flat-square&logo=git&logoColor=black" alt="Split Repo Architecture" />
-     <img src="https://img.shields.io/badge/Status-Live%20Console-00e65b?style=flat-square&logo=nextdotjs&logoColor=white" alt="Live Console" />
-     <img src="https://img.shields.io/badge/Backend-FastAPI-00e65b?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-     <img src="https://img.shields.io/badge/PQC-SHA3--512%20Fallback-00e65b?style=flat-square&logo=quantum& logoColor=white" alt="PQC" />
-     <img src="https://img.shields.io/badge/License-Proprietary-red?style=flat-square" alt="Proprietary" />
-  </p>
-ary" />
+<img src="https://img.shields.io/badge/Status-Live%20Console-00e65b?style=flat-square&logo=nextdotjs&logoColor=white" alt="Live Console" />
+<img src="https://img.shields.io/badge/Backend-FastAPI-00e65b?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+<img src="https://img.shields.io/badge/PQC-SHA3--512%20Fallback-00e65b?style=flat-square&logo=quantum&logoColor=white" alt="PQC" />
+   
+ <img src="https://img.shields.io/badge/License-Proprietary-red?style=flat-square" alt="Proprietary" />
   </p>
 </div>
 
